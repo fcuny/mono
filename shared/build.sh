@@ -4,6 +4,7 @@ set -xeuo pipefail
 
 git clone "https://github.com/bootc-dev/bootc.git" .
  
+export CARGO_PROFILE_RELEASE_DEBUG=false
 make bin install-all DESTDIR=/output
 
 # Measurement for the debug info experiment, not for merging.
